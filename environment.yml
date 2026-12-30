@@ -1,0 +1,17 @@
+name: pharm
+channels:
+  - defaults
+dependencies:
+  - pandas
+  - seaborn
+  - openpyxl
+  - numpy
+  - python=3.12
+  - scikit-learn
+  - statsmodels
+  - scipy
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - rdkit
+prefix: /opt/homebrew/Caskroom/miniconda/base/envs/pharm

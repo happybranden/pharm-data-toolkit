@@ -1,0 +1,18 @@
+# macOS & Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Confidential lab data (never upload)
+data/private/
+data/*_private.*
+data/*_raw.*
+*.xlsx
+*.xls
